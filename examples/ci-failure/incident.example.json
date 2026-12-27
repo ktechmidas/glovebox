@@ -1,0 +1,7 @@
+{
+  "repo": "owner/name",
+  "run_id": 1234567890,
+  "attempt": 1,
+  "job_name": "Unit tests",
+  "branch": "feature/something"
+}
